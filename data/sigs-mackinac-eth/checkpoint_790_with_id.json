@@ -1,0 +1,17 @@
+{
+  "value": {
+    "checkpoint": {
+      "merkle_tree_hook_address": "0x000000000000000000000000bb7e89e1c475cb02769ffcd8845e5b0b3343ecb7",
+      "mailbox_domain": 1,
+      "root": "0x9877e35e290d09feb05abd1c7a42716de1b0e128a67c2a94febc28b5f077dcdb",
+      "index": 790
+    },
+    "message_id": "0x8d0694e38e498774e9168e921c26b0cf8c01003da433e9ed3e4088a9ef81fedf"
+  },
+  "signature": {
+    "r": "0xc1bcafdc3d98912afbf85656e44f64dbbc8f623f81ee729fd3d7e64bb2b881bf",
+    "s": "0x4681ecf17061ccc1fb233425c60a8a1e8c00bb08708dc5bf604e7961bafdfe84",
+    "v": 28
+  },
+  "serialized_signature": "0xc1bcafdc3d98912afbf85656e44f64dbbc8f623f81ee729fd3d7e64bb2b881bf4681ecf17061ccc1fb233425c60a8a1e8c00bb08708dc5bf604e7961bafdfe841c"
+}
