@@ -1,32 +1,32 @@
 {
     "total": {
-        "eth": 817,
+        "eth": 818,
         "kadena": 975
     },
     "validators": {
         "eth": {
             "alcantara": {
-                "height": 817,
+                "height": 818,
                 "name": "alcantara",
                 "ok": true
             },
             "canakkale": {
-                "height": 817,
+                "height": 818,
                 "name": "canakkale",
                 "ok": true
             },
             "huajiang": {
-                "height": 817,
+                "height": 818,
                 "name": "huajiang",
                 "ok": true
             },
             "mackinac": {
-                "height": 817,
+                "height": 818,
                 "name": "mackinac",
                 "ok": true
             },
             "vinteCincoAbril": {
-                "height": 817,
+                "height": 818,
                 "name": "vinteCincoAbril",
                 "ok": true
             }
