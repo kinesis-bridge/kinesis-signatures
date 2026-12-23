@@ -1,49 +1,49 @@
 {
     "total": {
-        "eth": 838,
-        "kadena": 989
+        "eth": 844,
+        "kadena": 990
     },
     "validators": {
         "eth": {
             "alcantara": {
-                "height": 838,
+                "height": 844,
                 "name": "alcantara",
                 "ok": true
             },
             "canakkale": {
-                "height": 838,
+                "height": 844,
                 "name": "canakkale",
                 "ok": true
             },
             "huajiang": {
-                "height": 838,
+                "height": 844,
                 "name": "huajiang",
                 "ok": true
             },
             "mackinac": {
-                "height": 838,
+                "height": 844,
                 "name": "mackinac",
                 "ok": true
             },
             "vinteCincoAbril": {
-                "height": 838,
+                "height": 844,
                 "name": "vinteCincoAbril",
                 "ok": true
             }
         },
         "kadena": {
             "alcantara": {
-                "height": 989,
+                "height": 990,
                 "name": "alcantara",
                 "ok": true
             },
             "canakkale": {
-                "height": 989,
+                "height": 990,
                 "name": "canakkale",
                 "ok": true
             },
             "huajiang": {
-                "height": 989,
+                "height": 990,
                 "name": "huajiang",
                 "ok": true
             },
@@ -53,7 +53,7 @@
                 "ok": false
             },
             "vinteCincoAbril": {
-                "height": 989,
+                "height": 990,
                 "name": "vinteCincoAbril",
                 "ok": true
             }
