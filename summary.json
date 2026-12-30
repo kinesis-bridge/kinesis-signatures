@@ -1,7 +1,7 @@
 {
     "total": {
         "eth": 868,
-        "kadena": 1014
+        "kadena": 1015
     },
     "validators": {
         "eth": {
@@ -40,12 +40,12 @@
             "canakkale": {
                 "height": 1014,
                 "name": "canakkale",
-                "ok": true
+                "ok": false
             },
             "huajiang": {
                 "height": 1014,
                 "name": "huajiang",
-                "ok": true
+                "ok": false
             },
             "mackinac": {
                 "height": 961,
@@ -53,7 +53,7 @@
                 "ok": false
             },
             "vinteCincoAbril": {
-                "height": 1014,
+                "height": 1015,
                 "name": "vinteCincoAbril",
                 "ok": true
             }
